@@ -106,3 +106,7 @@ Then start it with `docker compose up -d crack-shack` and open `http://<server>:
 - **Show → Exterior**: siding, trim and shingles modeled from the photos. It follows the Walls and Roof toggles and steps aside when you look straight down (Top view).
 - **Show → Doors open**: the double doors and the entry door swing outward.
 - With nothing selected, **WASD / arrows** walk the view and **Q / E** turn it (Shift for faster). With a piece selected they nudge and turn the piece, as before.
+
+## Lighting wiring
+
+Lights are wired the way an electrician would: the panel feeds the first switch, 3-way travelers join the switch pair, and one switch leg runs to a **lighting junction box**. From the box, one home run goes to the near end of each row, and the boxes in a row are daisy-chained. The junction box is in **+ Add → Electrical**, ceiling or wall, and **Move to wall / Move to ceiling** in its panel swaps it. The wiring drawer shows a lighting diagram with each cable's size and length, how every box is connected, and a box-fill check.
