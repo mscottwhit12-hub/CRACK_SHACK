@@ -83,12 +83,12 @@ Then start it with `docker compose up -d crack-shack` and open `http://<server>:
 
 - Click a piece to select it, then drag it to move it. Dragging anywhere else orbits the view.
 - Arrow keys or W/A/S/D nudge the selected piece 1″ (hold Shift for 12″), relative to the view. Q and E turn it 15° counter-clockwise and clockwise. A piece against a wall shifts out as it turns.
-- Yard (top bar) shows the surroundings modeled from an aerial screenshot: lawn, driveway, house, tree lines and the young trees.
+- Yard shows the surroundings modeled from an aerial screenshot and photos: the house, deck and patio, lawn, driveway, lamp posts, tree lines and the young trees. The garage doors' position is a guess.
 - A selected floor piece gets a ring; drag its handle to turn the piece in 15° steps. R (or Rotate 90°) still turns it a quarter turn.
 - **+ Add** (top bar) adds any piece: machines, TVs and wall pieces, outlets, switches, floor boxes, the panel, strip lights and focus lights. To remove a piece, select it and press Delete.
 - Sheetrock (sloped ceiling plus the flat ceiling at the collar ties) and Pine walls (horizontal 1×6 boards, staggered 8′ joints, cut around windows, doors, outlets and switches) are display toggles on the top bar.
 - **Show** holds every visibility toggle: pieces (floor, wall, lights, electrical), finishes (sheetrock, pine walls), the shed and yard, and guides (grid, labels, dimensions). Electrical turns on by itself with Wiring.
-- **Lighting** switches between even light, daytime, dusk/dawn and night, and turns the shop lights on or off. The day, dusk and night scenes use sun or moon through the windows, with shadows, plus real light from the strip and focus lights. Fixture specs (lumens, color temperature, beam angle, edge softness, uplight) are set in the Lighting menu and saved with the layout. Light levels are in real units, bounce light depends on the finishes, and exposure adapts like your eyes.
+- **Lighting** switches between even light, daytime, dusk/dawn and night, and turns the shop lights on or off. The day, dusk and night scenes use sun or moon through the windows, with shadows, plus real light from the strip and focus lights. Fixture specs (lumens, color temperature, beam angle, edge softness, uplight) are set in the Lighting menu and saved with the layout. Light levels are in real units, bounce light is captured from the shop itself, so it takes the color of the walls, floor and machines, and exposure adapts like your eyes.
 - **File** has Save, Open and Print to PDF (or Ctrl+P). The PDF shows whatever is turned on: floor plan, two 3D views, the outside (when Exterior is on), two inside views and all four walls. Electrical (outlets, switches, floor boxes, panel) is hidden by default and turns on with Wiring.
 
 - **?** (or the ? key) lists every mouse and keyboard control, plus the shed's measurements.
